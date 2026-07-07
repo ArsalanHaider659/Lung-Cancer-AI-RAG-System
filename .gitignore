@@ -1,0 +1,17 @@
+# Python environment and cache
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Local databases & user records
+qdrant_db/
+users.json
+lung_cancer_chunks.json
+
+# Heavy model files (never push these to GitHub)
+*.keras
+*.h5
+*.pt
+*.bin
+*.safetensors
